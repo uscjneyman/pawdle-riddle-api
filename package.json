@@ -1,0 +1,18 @@
+{
+  "name": "pawdle-riddle-api",
+  "version": "1.0.0",
+  "description": "Custom riddle API for Pawdle",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "seed": "node scripts/generate-riddles.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
