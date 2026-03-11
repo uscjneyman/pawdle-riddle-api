@@ -39,7 +39,7 @@ app.get("/health", (_req, res) => {
     ok: true,
     total: riddles.length,
     categories: ["animals", "mystery", "science"],
-    lengths: [3, 4, 5, 6, 7, 8, 9, 10],
+    lengths: [4, 5, 6, 7, 8],
     difficulties: ["easy", "medium", "hard"]
   });
 });

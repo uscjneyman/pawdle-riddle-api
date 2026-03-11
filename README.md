@@ -5,10 +5,10 @@ Custom riddle API for Pawdle, designed to run on Heroku.
 ## Dataset rules implemented
 
 - Categories: `animals`, `mystery`, `science`
-- Word lengths: `3,4,5,6,7,8,9,10` (8 lengths)
+- Word lengths: `4,5,6,7,8` (5 lengths)
 - Riddles per category per length: `50`
-- Total per category: `400`
-- Total overall: `1200`
+- Total per category: `250`
+- Total overall: `750`
 - Difficulty split per category+length bucket: `17 easy`, `17 medium`, `16 hard`
 
 This keeps difficulty as even as possible while preserving exactly 50 entries per bucket.
